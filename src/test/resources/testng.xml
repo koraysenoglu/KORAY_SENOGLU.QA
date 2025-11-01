@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM="https://testng.org/testng-1.0.dtd">
+
+        <suite name="Insider Case Study - Full Suite" verbose="1" parallel="false">
+
+        <test name="Step 1 - Home Page">
+        <classes>
+        <class name="com.koray.qa.tests.HomePageTest"/>
+        </classes>
+        </test>
+
+        <test name="Step 2 - Careers Page">
+        <classes>
+        <class name="com.koray.qa.tests.CareersPageTest"/>
+        </classes>
+        </test>
+
+        <test name="Step 3 - End-to-End Flow">
+        <classes>
+        <class name="com.koray.qa.tests.QaJobs_EndToEndTest"/>
+        </classes>
+        </test>
+
+        </suite>
